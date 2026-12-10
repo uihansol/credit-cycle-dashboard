@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:02:10Z",
+  "updated_at": "2026-12-10T16:51:35Z",
   "source": "fredgraph.csv",
   "series": {
     "BAA": {
@@ -27,11 +27,10 @@
       "last": "2026-11-01"
     },
     "DBAA": {
-      "rows": 10678,
-      "valid": 10268,
+      "rows": 10679,
+      "valid": 10269,
       "first": "1986-01-02",
-      "last": "2026-12-07",
-      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DBAA&cosd=2026-08-12 (HTTP Error 404: Not Found)"
+      "last": "2026-12-08"
     },
     "DAAA": {
       "rows": 10679,
@@ -76,10 +75,10 @@
       "last": "2026-11-01"
     },
     "VIX": {
-      "rows": 9636,
-      "valid": 9334,
+      "rows": 9637,
+      "valid": 9335,
       "first": "1990-01-02",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     "VIXM": {
       "rows": 443,

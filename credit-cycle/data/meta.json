@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:50:53Z",
+  "updated_at": "2026-12-10T10:02:10Z",
   "source": "fredgraph.csv",
   "series": {
     "BAA": {
@@ -30,31 +30,32 @@
       "rows": 10678,
       "valid": 10268,
       "first": "1986-01-02",
-      "last": "2026-12-07"
+      "last": "2026-12-07",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DBAA&cosd=2026-08-12 (HTTP Error 404: Not Found)"
     },
     "DAAA": {
-      "rows": 10678,
-      "valid": 10268,
+      "rows": 10679,
+      "valid": 10269,
       "first": "1986-01-02",
-      "last": "2026-12-07"
+      "last": "2026-12-08"
     },
     "DGS10": {
-      "rows": 10678,
-      "valid": 10238,
+      "rows": 10679,
+      "valid": 10239,
       "first": "1986-01-02",
-      "last": "2026-12-07"
+      "last": "2026-12-08"
     },
     "DGS2": {
-      "rows": 10678,
-      "valid": 10238,
+      "rows": 10679,
+      "valid": 10239,
       "first": "1986-01-02",
-      "last": "2026-12-07"
+      "last": "2026-12-08"
     },
     "HY": {
-      "rows": 847,
-      "valid": 839,
+      "rows": 848,
+      "valid": 840,
       "first": "2023-09-26",
-      "last": "2026-12-07"
+      "last": "2026-12-08"
     },
     "HYM": {
       "rows": 39,
@@ -63,10 +64,10 @@
       "last": "2026-11-01"
     },
     "BBB": {
-      "rows": 844,
-      "valid": 836,
+      "rows": 845,
+      "valid": 837,
       "first": "2023-09-29",
-      "last": "2026-12-07"
+      "last": "2026-12-08"
     },
     "BBBM": {
       "rows": 39,

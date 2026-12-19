@@ -1,96 +1,111 @@
 {
-  "updated_at": "2026-12-18T01:06:36Z",
+  "updated_at": "2026-12-19T00:58:15Z",
   "source": "fredgraph.csv",
   "series": {
     "BAA": {
       "rows": 606,
       "valid": 606,
       "first": "1976-06-01",
-      "last": "2026-11-01"
+      "last": "2026-11-01",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     },
     "AAA": {
       "rows": 606,
       "valid": 606,
       "first": "1976-06-01",
-      "last": "2026-11-01"
+      "last": "2026-11-01",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=AAA&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     },
     "GS10": {
       "rows": 606,
       "valid": 606,
       "first": "1976-06-01",
-      "last": "2026-11-01"
+      "last": "2026-11-01",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=GS10&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     },
     "GS2": {
       "rows": 606,
       "valid": 606,
       "first": "1976-06-01",
-      "last": "2026-11-01"
+      "last": "2026-11-01",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=GS2&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     },
     "DBAA": {
       "rows": 10685,
       "valid": 10275,
       "first": "1986-01-02",
-      "last": "2026-12-16"
+      "last": "2026-12-16",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DBAA&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     },
     "DAAA": {
       "rows": 10685,
       "valid": 10275,
       "first": "1986-01-02",
-      "last": "2026-12-16"
+      "last": "2026-12-16",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DAAA&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     },
     "DGS10": {
       "rows": 10685,
       "valid": 10245,
       "first": "1986-01-02",
-      "last": "2026-12-16"
+      "last": "2026-12-16",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     },
     "DGS2": {
       "rows": 10685,
       "valid": 10245,
       "first": "1986-01-02",
-      "last": "2026-12-16"
+      "last": "2026-12-16",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     },
     "HY": {
       "rows": 854,
       "valid": 846,
       "first": "2023-09-26",
-      "last": "2026-12-16"
+      "last": "2026-12-16",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     },
     "HYM": {
       "rows": 39,
       "valid": 38,
       "first": "2023-10-01",
-      "last": "2026-11-01"
+      "last": "2026-11-01",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-08-21&fq=Monthly&fam=avg (HTTP Error 403: Forbidden)"
     },
     "BBB": {
       "rows": 851,
       "valid": 843,
       "first": "2023-09-29",
-      "last": "2026-12-16"
+      "last": "2026-12-16",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A4CBBB&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     },
     "BBBM": {
       "rows": 39,
       "valid": 38,
       "first": "2023-10-01",
-      "last": "2026-11-01"
+      "last": "2026-11-01",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A4CBBB&cosd=2026-08-21&fq=Monthly&fam=avg (HTTP Error 403: Forbidden)"
     },
     "VIX": {
       "rows": 9642,
       "valid": 9340,
       "first": "1990-01-02",
-      "last": "2026-12-16"
+      "last": "2026-12-16",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     },
     "VIXM": {
       "rows": 443,
       "valid": 442,
       "first": "1990-02-01",
-      "last": "2026-11-01"
+      "last": "2026-11-01",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-08-21&fq=Monthly&fam=avg (HTTP Error 403: Forbidden)"
     },
     "USREC": {
       "rows": 611,
       "valid": 611,
       "first": "1976-01-01",
-      "last": "2026-11-01"
+      "last": "2026-11-01",
+      "error": "다운로드 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=USREC&cosd=2026-08-21 (HTTP Error 403: Forbidden)"
     }
   }
 }

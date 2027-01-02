@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:18:16Z",
+  "updated_at": "2027-01-02T02:19:17Z",
   "source": "fredgraph.csv",
   "series": {
     "BAA": {
@@ -87,10 +87,10 @@
       "last": "2026-12-01"
     },
     "USREC": {
-      "rows": 611,
-      "valid": 611,
+      "rows": 612,
+      "valid": 612,
       "first": "1976-01-01",
-      "last": "2026-11-01"
+      "last": "2026-12-01"
     }
   }
 }
